@@ -117,4 +117,8 @@ If you use Qwen2.5-1M in your research, please cite the technical report:
 }
 ```
 
+## Tutorial
+
+https://softwarejournal.blog/blog/qwen2-5-7b-instruct-1m-python-explained/
+
 Feel free to use this translated version directly in your repository. If you have any additional sections (e.g., custom finetuning instructions, local deployment tips, or evaluation results), you can append them after the “Quick Start” section.
