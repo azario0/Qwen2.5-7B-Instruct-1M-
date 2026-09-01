@@ -1,24 +1,3 @@
-license: apache-2.0
-language:
-- en
-- zh
-- fr
-- es
-- pt
-- de
-- it
-- ru
-- ja
-- ko
-- vi
-- th
-- ar
-pipeline_tag: text-generation
-tags:
-- chat
-library_name: transformers
----
-
 # Qwen2.5-7B-Instruct-1M
 
 [![Qwen Chat](https://img.shields.io/badge/%F0%9F%92%9C%EF%B8%8F%20Qwen%20Chat%20-536af5)](https://chat.qwenlm.ai/)
